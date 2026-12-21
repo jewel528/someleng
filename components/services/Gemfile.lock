@@ -2,7 +2,7 @@ GEM
   remote: https://rubygems.org/
   specs:
     aws-eventstream (1.4.1)
-    aws-partitions (1.1323.0)
+    aws-partitions (1.1324.0)
     aws-sdk-core (3.277.0)
       aws-eventstream (~> 1, >= 1.4.1)
       aws-partitions (~> 1, >= 1.992.0)
@@ -12,8 +12,8 @@ GEM
       jmespath (~> 1, >= 1.6.1)
       logger
       rexml (~> 3.4, >= 3.4.2)
-    aws-sdk-ec2 (1.679.0)
-      aws-sdk-core (~> 3, >= 3.274.0)
+    aws-sdk-ec2 (1.682.0)
+      aws-sdk-core (~> 3, >= 3.277.0)
       aws-sigv4 (~> 1.5)
     aws-sdk-ecs (1.263.0)
       aws-sdk-core (~> 3, >= 3.276.0)
@@ -42,7 +42,7 @@ GEM
     rake (13.4.2)
     reline (0.7.0)
       io-console (~> 0.5)
-    rexml (3.4.8)
+    rexml (3.5.1)
     rspec (3.13.2)
       rspec-core (~> 3.13.0)
       rspec-expectations (~> 3.13.0)
